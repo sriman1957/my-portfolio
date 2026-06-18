@@ -1,0 +1,20 @@
+.about {
+  padding: 4rem 8%;
+  text-align: center;
+  /* min-height: 70vh; */
+}
+
+.about h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2.5rem;
+  color : #f8fafc;
+  margin-bottom: 2rem;
+}
+
+.about p {
+  color: #94a3b8;
+  line-height: 2;
+  font-size: 1.2rem;
+  max-width: 900px;
+  margin: auto;
+}
