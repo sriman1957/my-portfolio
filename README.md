@@ -1,16 +1,79 @@
-# React + Vite
+# My Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website built using React and Vite.
 
-Currently, two official plugins are available:
+## About
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This portfolio showcases my skills, education, and contact information.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Responsive Design
+* Hero Section
+* About Me Section
+* Skills Section
+* Education Section
+* Contact Section
+* Smooth Scrolling Navigation
+* Interactive Hover Effects
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React
+* Vite
+* JavaScript
+* HTML5
+* CSS3
+
+## Skills Showcased
+
+### Skills I Know
+
+* HTML
+* CSS
+* JavaScript
+* Java
+* Golang
+* React
+* MySQL
+* Git
+* GitHub
+* GitLab
+
+### Currently Learning
+
+* TypeScript
+* Swift
+* Zig
+* DSA
+
+## Education
+
+Bachelor of Technology (B.Tech)
+
+Information Technology
+
+Lakireddy Bali Reddy College of Engineering
+
+2024 - 2028
+
+## Contact
+
+GitHub: https://github.com/sriman1957
+
+LinkedIn: https://www.linkedin.com/in/srimannarayanak/
+
+Email: [srimank1905@gmail.com](mailto:srimank1905@gmail.com)
+
+## Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Build Project
+
+```bash
+npm run build
+```
